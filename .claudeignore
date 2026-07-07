@@ -1,0 +1,58 @@
+# General Purpose .claudeignore file for ignoring files and directories in a project.
+# Reduces noise and improves performance by excluding unnecessary files from processing.
+# Also helps remove sensitive information from being included in outputs.
+# Use alongside .claude/settings.json for optimal results.
+
+# Sensitive
+.env
+.env.*
+**/*.pfx
+**/*.p12
+**/*.key
+**/*.pem
+**/.ssh/**
+**/terraform.tfstate*
+**/*.log
+
+# Common bloat
+**/node_modules/**
+**/dist/**
+**/build/**
+**/out/**
+**/.idea/**
+**/.vscode/**
+**/.DS_Store
+**/Thumbs.db
+**/coverage/**
+
+# Python
+**/__pycache__/**
+**/.venv/**
+**/venv/**
+**/.pytest_cache/**
+**/.mypy_cache/**
+**/.ruff_cache/**
+**/.tox/**
+
+# JS/TS/Svelte
+**/.svelte-kit/**
+**/.next/**
+**/.nuxt/**
+**/.turbo/**
+**/.pnpm-store/**
+**/*.tsbuildinfo
+
+# Local env/secret patterns often used with compose
+**/*.env
+**/*.env.*
+**/env/**
+**/.envrc
+**/secrets/**
+**/*secret*.env*
+**/*secret*.yml
+**/*secret*.yaml
+**/secret/**
+**/*secrets*.env*
+**/*secrets*.yml
+**/*secrets*.yaml
+**/keys/**
