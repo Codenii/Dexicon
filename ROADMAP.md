@@ -105,7 +105,7 @@ Deep overlay customization, once the core overlay system has proven stable.
 
 ---
 
-## v3.0.0 - Auto-Mode (Computer Vision) *(Tentative)*
+## v3.0.0 - Auto-Mode (Computer Vision) _(Tentative)_
 
 The "endgame" feature discussed from the start: fully automatic shiny detection for users with the hardware to run it, sitting alongside manual mode for everyone else (lower-end PCs, physical consoles without capture cards).
 
@@ -120,7 +120,7 @@ The "endgame" feature discussed from the start: fully automatic shiny detection 
 
 ---
 
-## v4.0.0 - Dexicon Share *(Tentative)*
+## v4.0.0 - Dexicon Share _(Tentative)_
 
 An optional web platform for sharing dex progress and hunt history publicly. Direct successor to the old "Shiny Share" concept.
 

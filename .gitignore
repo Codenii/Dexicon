@@ -9,4 +9,6 @@ build
 
 bin/
 
+.settings/
+
 .vscode/
